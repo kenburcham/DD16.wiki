@@ -27,4 +27,5 @@ No need to worry. We got you covered. Why not....
 2. Create a sports or academics page on the [[Logos Information]] page.
 3. Write something about a your favorite Cambodian tradition.
 4. What is your [[Favorite Logos class ever]]?
-5. Choose a "Web 2.0" tool from the following link. Create a page and write a review about it. http://larryferlazzo.edublogs.org/2014/02/24/the-all-time-best-web-2-0-applications-for-education/
+5. Choose a "Web 2.0" tool from the following link. Create a page and write a review about it. 
+http://larryferlazzo.edublogs.org/2015/11/08/the-best-web-2-0-applications-for-education-in-2015/
