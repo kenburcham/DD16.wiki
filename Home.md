@@ -32,3 +32,5 @@ No need to worry. We got you covered. Why not....
 3. Write something about a your favorite Cambodian tradition.
 4. What is your [[Favorite Logos class ever]]?
 5. Who would you vote for in the 9th grade School Election? Trump or Hillary?
+
+Extra credit: Find Mr. Burcham's original wiki wiki page on the internet added last century! Link to it from this page: [[Mr Burcham is Old]]
