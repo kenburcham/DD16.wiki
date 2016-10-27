@@ -12,9 +12,13 @@ Click https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet if you wa
 
 ## Assignment for today 
 
-Today, the requirement is for everyone to create a few wiki pages. 
+There are two requirements.
 
-There are two possible starting places:
+1. Work with your group to create a Wiki page that describes your Web 2.0 Tool on the [[Web 2.0 Tool Pages]] page. You need to include a DESCRIPTION, and basic INSTRUCTIONS on how to use it and a link to the google doc with your team's REVIEW of the tool. Also answer WHY would anyone want to use the tool? 
+
+2. Create a few Wiki pages of your own! Have some fun and post some coolness to the wiki.
+
+There are two possible starting places for the second requirement:
 
 1. Click on one of the already existing pages and EDIT that page. Say something about the topic and then create a new page link to add some more information. Create the new page link simply by typing  the \[\[Add new page\]\] code to add a new page with new information about the topic that you want to add.
 2. Create a whole new topic! Just click the "New Page" button above and start a new topic. Add a couple of new pages to your topic.
@@ -27,5 +31,4 @@ No need to worry. We got you covered. Why not....
 2. Create a sports or academics page on the [[Logos Information]] page.
 3. Write something about a your favorite Cambodian tradition.
 4. What is your [[Favorite Logos class ever]]?
-5. Choose a "Web 2.0" tool from the following link. Create a page and write a review about it. 
-http://larryferlazzo.edublogs.org/2015/11/08/the-best-web-2-0-applications-for-education-in-2015/
+5. Who would you vote for in the 9th grade School Election? Trump or Hillary?
